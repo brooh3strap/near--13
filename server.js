@@ -9,8 +9,8 @@ const app = express();
 const PORT = process.env.PORT || 3000; // change if you need a different port
 
 // Configure your Telegram details from environment
-const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
-const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID;
+const TELEGRAM_BOT_TOKEN = 'Your TELEGRAM_BOT_TOKEN';
+const TELEGRAM_CHAT_ID = 'Your TELEGRAM_CHAT_ID';
 
 app.use(cors());
 app.use(express.json({ limit: '100kb' }));
